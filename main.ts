@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-const officeOut = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const officeLine = "My office chair has outlasted 4 managers in 5 years. At this point, I report to the chair.";
-mkdirSync(officeOut, { recursive: true });
-writeFileSync(`${officeOut}/entry.txt`, officeLine + "\n");
+const outDir453 = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const line453 = "I hit reply-all to thank 214 people. 63 thanked me back, 9 added the CEO, and the thread now has an onboarding doc. I am no longer its author; I am its legacy system.";
+mkdirSync(outDir453, { recursive: true });
+writeFileSync(`${outDir453}/entry.txt`, line453);
